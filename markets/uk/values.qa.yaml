@@ -1,4 +1,6 @@
-buckets: []
+
+buckets:
+  - bucket2
 secrets: []
 kmsKeys: []
 functions: []
