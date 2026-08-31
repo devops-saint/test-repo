@@ -1,5 +1,5 @@
 buckets:
-  - bucket1
+  - bucket12
 secrets: []
 kmsKeys: []
 functions: []
