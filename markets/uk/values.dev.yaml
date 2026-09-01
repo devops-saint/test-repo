@@ -2,6 +2,7 @@ buckets:
   - bucket12
   - bucket4
   - bucket20
+  - test-dev1
 secrets: []
 kmsKeys: []
 functions: []
