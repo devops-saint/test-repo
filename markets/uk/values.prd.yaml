@@ -3,6 +3,8 @@ buckets:
   - bucket6
   - bucket22
   - test123
-secrets: []
+  - test-prd1
+secrets:
+  - "arn:aws:secretsmanager:eu-west-1:612623080280:secret:github-token-jAHoLb"
 kmsKeys: []
 functions: []
