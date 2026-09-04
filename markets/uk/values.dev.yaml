@@ -3,6 +3,7 @@ buckets:
   - bucket4
   - bucket20
   - bucket1a
+  - bucket2a
 secrets: []
 kmsKeys: []
 functions: []
