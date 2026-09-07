@@ -4,6 +4,7 @@ buckets:
   - bucket22
   - test123
   - dummy-bkt1
+  - bkt3
 secrets: []
 kmsKeys: []
 functions: []
