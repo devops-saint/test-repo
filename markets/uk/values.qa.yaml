@@ -5,6 +5,7 @@ buckets:
   - bucket21
   - dummy-bkt1
   - bkt1
+  - buck1
 secrets: []
 kmsKeys: []
 functions: []
