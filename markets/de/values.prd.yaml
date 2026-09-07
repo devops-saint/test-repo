@@ -1,0 +1,8 @@
+buckets:
+  - bucket3
+  - bucket6
+  - bucket22
+  - test123
+secrets: []
+kmsKeys: []
+functions: []
