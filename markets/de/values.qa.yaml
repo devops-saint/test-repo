@@ -1,0 +1,8 @@
+buckets:
+  - bucket2
+  - bucket5
+  - bucket21
+  - bkt12
+secrets: []
+kmsKeys: []
+functions: []
