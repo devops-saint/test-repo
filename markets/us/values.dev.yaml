@@ -4,6 +4,7 @@ buckets:
   - bucket20
   - bucket1a
   - bucket2a
+  - bkt2
 secrets: []
 kmsKeys: []
 functions: []
