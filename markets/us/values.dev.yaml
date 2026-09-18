@@ -7,6 +7,7 @@ buckets:
   - bkt2
   - bkt121
   - buck1
+  - bkt1
 secrets: []
 kmsKeys: []
 functions: []
